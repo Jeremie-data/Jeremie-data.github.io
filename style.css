@@ -1,0 +1,24 @@
+h1{
+font-size: 30px;
+text-align: center;
+color: red;
+}
+
+p{
+font-size: 20px;
+text-align: left;
+font-family: Helvetica, sans-serif;
+}
+
+.lien {
+    font-size: 1.2em;
+}
+
+
+body {
+    background-image: url("fond nuage.jpg");
+    background-size: cover;      /* couvre tout l’écran */
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+}
